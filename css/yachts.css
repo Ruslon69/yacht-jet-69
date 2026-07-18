@@ -1,48 +1,48 @@
 .yachts {
-    padding-top: 150px;
+    padding-top: 80px;
 }
-
-.yachts .container {}
 
 .yachts-title {
     font-weight: 500;
-    font-size: 48px;
+    font-size: 28px;
     line-height: 1;
     letter-spacing: -0.02em;
     text-align: center;
     color: #fbfbfb;
-
 }
 
 .yachts-list {
     display: flex;
-    gap: 25px;
-    margin: 75px 0;
-        
+    flex-direction: column;
+    gap: 32px;
+    margin: 40px 0;
 }
 
 .yachts-item {
     border-radius: 24px;
     background: #fbfbfb;
-    width: calc((100% - 50px) / 3);
     overflow: hidden;
 }
 
 .yachts-card {
     padding: 12px;
-   
 }
 
-
 .yachts-card-title {
+    max-width: 150px;
     font-weight: 500;
     font-size: 16px;
     line-height: 1.2;
     letter-spacing: -0.04em;
     text-transform: uppercase;
-    color: #1b414b;}
+    color: #1b414b;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
 
 .yachts-card-type {
+    flex-shrink: 0;
     font-weight: 400;
     font-size: 13px;
     line-height: 1.18;
@@ -52,8 +52,6 @@
     opacity: 0.4;
 }
 
-.yachts-card-specs {}
-
 .yachts-spec-label {
     font-weight: 400;
     font-size: 14px;
@@ -61,6 +59,7 @@
     letter-spacing: 0.03em;
     text-transform: uppercase;
     color: #040306;
+    opacity: 0.4;
 }
 
 .yachts-spec-value {
@@ -68,22 +67,29 @@
     font-size: 14px;
     line-height: 1.18;
     letter-spacing: 0.03em;
-    color: #040306;}
+    color: #040306;
+}
 
 .yachts-link {
     font-weight: 500;
-    font-size: 18px;
-    line-height: 1.1;
+    font-size: 14px;
+    line-height: 1.3;
     letter-spacing: -0.02em;
     color: #fbfbfb;
-    margin: 40px auto 150px;
+    margin: 40px auto 80px;
     display: block;
     border: 1px solid rgba(251, 251, 251, 0.35);
     border-radius: 15px;
-    padding: 16px 40px;
-    width: 179px;
-    height: 52px;
+    padding: 14px 32px;
+    width: 141px;
     text-align: center;
+    transition: background-color 250ms ease, color 250ms ease;
+}
+
+.yachts-link:hover,
+.yachts-link:focus {
+    background: #fbfbfb;
+    color: #1b414b;
 }
 
 .yachts-card img {
@@ -104,15 +110,71 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 12px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid rgba(4, 3, 6, 0.1);
 }
 
 .yachts-card-specs {
     display: flex;
     justify-content: space-between;
+    gap: 24px;
 }
+
 .yachts-specs-labels,
 .yachts-specs-values {
     display: flex;
     flex-direction: column;
     gap: 8px;
+}
+
+@media screen and (min-width: 768px) {
+    .yachts {
+        padding-top: 100px;
+    }
+
+    .yachts-title {
+        max-width: 645px;
+        margin: 0 auto;
+        font-size: 48px;
+    }
+
+    .yachts-list {
+        gap: 32px;
+        margin: 75px auto 50px;
+        max-width: 336px;
+    }
+
+    .yachts-link {
+        width: 179px;
+        margin-bottom: 100px;
+        padding: 16px 40px;
+        font-size: 18px;
+        line-height: 1.1;
+    }
+}
+
+@media screen and (min-width: 1280px) {
+    .yachts {
+        padding-top: 150px;
+    }
+
+    .yachts-list {
+        flex-direction: row;
+        gap: 25px;
+        max-width: none;
+        margin-bottom: 50px;
+    }
+
+    .yachts-item {
+        width: calc((100% - 50px) / 3);
+    }
+
+    .yachts-card-title {
+        max-width: 177px;
+    }
+
+    .yachts-link {
+        margin-bottom: 150px;
+    }
 }

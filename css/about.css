@@ -1,0 +1,120 @@
+.about {
+    margin-top: -59px;
+}
+
+.about .container {
+    padding-top: 40px;
+    border-radius: 24px;
+    background: #fbfbfb;
+    overflow: hidden;
+}
+
+.about-title {
+    margin-bottom: 40px;
+    font-weight: 500;
+    font-size: 28px;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    color: #1b414b;
+}
+
+.about-subtitle {
+    margin-bottom: 20px;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1;
+    letter-spacing: -0.02em;
+    color: #1b414b;
+}
+
+.about-text {
+    margin-bottom: 40px;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 1.4;
+    letter-spacing: -0.02em;
+    color: #040306;
+    opacity: 0.4;
+}
+
+.about-image {
+    width: calc(100% + 40px);
+    max-width: none;
+    height: 395px;
+    margin: 0 -20px;
+    object-fit: cover;
+}
+
+@media screen and (min-width: 768px) {
+    .about {
+        margin-top: -67px;
+    }
+
+    .about .container {
+        padding-top: 50px;
+    }
+
+    .about-title {
+        max-width: 536px;
+        margin-bottom: 50px;
+        font-size: 48px;
+    }
+
+    .about-subtitle,
+    .about-text {
+        max-width: 389px;
+        margin-left: auto;
+    }
+
+    .about-subtitle {
+        font-size: 23px;
+    }
+
+    .about-text {
+        margin-bottom: 50px;
+        font-size: 13px;
+    }
+
+    .about-image {
+        width: calc(100% + 64px);
+        height: 470px;
+        margin: 0 -32px;
+    }
+}
+
+@media screen and (min-width: 1280px) {
+    .about {
+        margin-top: -35px;
+    }
+
+    .about .container {
+        display: grid;
+        grid-template-columns: 537px 354px 1fr;
+        column-gap: 50px;
+        padding-top: 50px;
+    }
+
+    .about-title {
+        grid-column: 1 / 2;
+        margin-bottom: 100px;
+    }
+
+    .about-subtitle {
+        grid-column: 2 / 4;
+        max-width: 354px;
+        margin-left: 0;
+    }
+
+    .about-text {
+        grid-column: 2 / 4;
+        max-width: 354px;
+        margin-left: 0;
+        margin-bottom: 0;
+    }
+
+    .about-image {
+        grid-column: 1 / -1;
+        width: calc(100% + 30px);
+        margin: 0 -15px;
+    }
+}

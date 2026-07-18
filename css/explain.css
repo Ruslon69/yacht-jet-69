@@ -1,0 +1,93 @@
+.explain {
+    padding-bottom: 80px;
+}
+
+.explain .container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.explain-list {
+    display: grid;
+    gap: 40px;
+    padding: 80px 20px;
+    border-radius: 24px;
+    background: #1b414b;
+}
+
+.explain-number {
+    margin-bottom: 18px;
+    padding-bottom: 18px;
+    border-bottom: 2px solid rgba(251, 251, 251, 0.1);
+    font-weight: 500;
+    font-size: 28px;
+    line-height: 1;
+    letter-spacing: -0.05em;
+    color: #fbfbfb;
+}
+
+.explain-text {
+    max-width: 292px;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 1.17;
+    letter-spacing: -0.02em;
+    color: rgba(251, 251, 251, 0.8);
+}
+
+.explain-image {
+    width: 100%;
+    height: 424px;
+    border-radius: 24px;
+    object-fit: cover;
+}
+
+@media screen and (min-width: 768px) {
+    .explain {
+        padding-bottom: 100px;
+    }
+
+    .explain .container {
+        gap: 32px;
+    }
+
+    .explain-list {
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 32px;
+        row-gap: 44px;
+        padding: 90px 32px;
+    }
+
+    .explain-number {
+        margin-bottom: 18px;
+        font-size: 32px;
+    }
+
+    .explain-text {
+        font-size: 13px;
+        line-height: 1.15;
+    }
+}
+
+@media screen and (min-width: 1280px) {
+    .explain {
+        padding-bottom: 150px;
+    }
+
+    .explain .container {
+        display: grid;
+        grid-template-columns: 716px 432px;
+        gap: 32px;
+        align-items: stretch;
+    }
+
+    .explain-list {
+        column-gap: 44px;
+        padding: 90px 50px;
+    }
+
+    .explain-image {
+        height: 100%;
+    }
+}

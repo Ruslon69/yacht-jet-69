@@ -1,29 +1,74 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
 body {
-    font-family: "Inter" sans-serif;
+    font-family: "Inter", sans-serif;
     color: #fbfbfb;
     margin: 0;
     background: #0e1823;
 }
+
+html {
+    scroll-behavior: smooth;
+}
+
 a {
     text-decoration: none;
     color: currentColor;
 }
+
 ul,ol {
     list-style: none;
     margin: 0;
     padding: 0;
 }
+
 h1,h2,h3,h4,h5,h6,p {
     margin: 0;
 }
+
 address {
     font-style: normal;
 }
+
 img {
     display: block;
+    max-width: 100%;
+    height: auto;
 }
+
 .container {
-    max-width: 1210px;
+    max-width: 375px;
     margin: 0 auto;
-    padding: 0 15px;
+    padding: 0 20px;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    border: 0;
+    padding: 0;
+    white-space: nowrap;
+    clip-path: inset(100%);
+    clip: rect(0 0 0 0);
+    overflow: hidden;
+}
+
+@media screen and (min-width: 768px) {
+    .container {
+        max-width: 768px;
+        padding: 0 32px;
+    }
+}
+
+@media screen and (min-width: 1280px) {
+    .container {
+        max-width: 1210px;
+        padding: 0 15px;
+    }
 }
